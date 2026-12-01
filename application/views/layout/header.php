@@ -113,7 +113,7 @@
                   <a href="<?php echo base_url('pendaftaran'); ?>" class="nav-link text-left">Pendaftaran Kursus</a>
                 </li>
                 <li>
-                  <a href="<?php echo base_url('program_kursus'); ?>" class="nav-link text-left">Data Program Kursus</a>
+                  <a href="<?php echo base_url('histori_daftar'); ?>" class="nav-link text-left">Histori Daftar</a>
                 </li>
                 <li>
                   <a href="<?php echo base_url('history_pembayaran'); ?>" class="nav-link text-left">History Pembayaran</a>

@@ -27,6 +27,29 @@
 
   <link rel="stylesheet" href="<?php echo base_url(); ?>css/style.css">
 
+  <style>
+    .site-navbar .site-navigation .site-menu {
+      padding-left: 15px;
+      white-space: nowrap;
+    }
+    .site-navbar .site-navigation .site-menu > li > a,
+    .site-navbar .site-navigation .site-menu .active > a {
+      padding: 15px 12px;
+      font-size: 15px;
+      white-space: nowrap;
+    }
+    .site-navbar .site-navigation .site-menu .has-children > a {
+      padding-right: 20px;
+    }
+    .site-navbar .site-logo {
+      flex-shrink: 0;
+    }
+    .site-navbar .social-wrap {
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+  </style>
+
 </head>
 
 <body data-spy="scroll" data-target=".site-navbar-target" data-offset="300">
@@ -46,12 +69,12 @@
     <div class="py-2 bg-light">
       <div class="container">
         <div class="row align-items-center">
-          <div class="col-lg-9 d-none d-lg-block">
+          <div class="col-lg-7 d-none d-lg-block">
             <a href="#" class="small mr-3"><span class="icon-question-circle-o mr-2"></span> Have a questions?</a> 
             <a href="#" class="small mr-3"><span class="icon-phone2 mr-2"></span> 10 20 123 456</a> 
             <a href="#" class="small mr-3"><span class="icon-envelope-o mr-2"></span> info@mydomain.com</a> 
           </div>
-          <div class="col-lg-3 text-right">
+          <div class="col-lg-5 text-right text-nowrap">
             <?php
               if(($this->session->userdata('email')) != null) {   ?>
                 <b>Selamat Datang, <?php echo $this->session->userdata('nama') ? $this->session->userdata('nama') : $this->session->userdata('email'); ?></b>
@@ -67,7 +90,7 @@
 
     <header class="site-navbar py-4 js-sticky-header site-navbar-target" role="banner">
       <div class="container">
-        <div class="d-flex align-items-center">
+        <div class="d-flex align-items-center flex-nowrap">
           <div class="site-logo">
             <a href="<?php echo base_url(); ?>" class="d-block">
               <img src="<?php echo base_url(); ?>images/logo.jpg" alt="Image" class="img-fluid">
@@ -87,7 +110,7 @@
                   </ul>
                 </li>
                 <li>
-                  <a href="<?php echo base_url('pendaftaran_kursus'); ?>" class="nav-link text-left">Pendaftaran Kursus</a>
+                  <a href="<?php echo base_url('pendaftaran'); ?>" class="nav-link text-left">Pendaftaran Kursus</a>
                 </li>
                 <li>
                   <a href="<?php echo base_url('program_kursus'); ?>" class="nav-link text-left">Data Program Kursus</a>

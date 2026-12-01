@@ -60,6 +60,7 @@ class Login extends CI_Controller {
             $this->load->view('Layout/Wrapper', $data);
         } else {
             $data = array(
+                'nopeserta' => $this->Login_model->generate_nopeserta(),
                 'nmpeserta' => $this->input->post('nmpeserta'),
                 'alamat'    => $this->input->post('alamat'),
                 'kota'      => $this->input->post('kota'),

@@ -1,10 +1,10 @@
 <div class="content-wrapper">
     <!-- Content Header (Page header) -->
     <div class="content-header">
-        <div class="container-fluid">
+        <div class="container-fluid py-5">
             <div class="card card-primary card-outline">
                 <div class="card-header">
-                    <h5 class="m-0"><strong>Lihat Pendaftaran Peserta</strong></h5>
+                    <h5 class="m-0 py-2"><strong>Lihat Pendaftaran Peserta</strong></h5>
                 </div>
                 <div class="card-body">
                     <?= $this->session->flashdata('pesan');?>

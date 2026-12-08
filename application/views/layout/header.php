@@ -35,7 +35,7 @@
     .site-navbar .site-navigation .site-menu > li > a,
     .site-navbar .site-navigation .site-menu .active > a {
       padding: 15px 12px;
-      font-size: 15px;
+      font-size: 18px;
       white-space: nowrap;
     }
     .site-navbar .site-navigation .site-menu .has-children > a {

@@ -1,11 +1,11 @@
 <div class="custom-breadcrumns border-bottom">
-  <div class="container">
+  <div class="container py-2">
     <a href="<?= base_url() ?>">Home</a>
     <span class="mx-3 icon-keyboard_arrow_right"></span>
-    <span class="current">Pendaftaran Kursus</span>
+    <span class="current py-2">Pendaftaran Kursus</span>
   </div>
 </div>
-<div class="container">
+<div class="container py-5">
   <div class="row justify-content-center">
     <div class="col-lg-8 col-md-10 col-sm-12">
       <h4 class="text-center mb-4">Pendaftaran Kursus</h4>

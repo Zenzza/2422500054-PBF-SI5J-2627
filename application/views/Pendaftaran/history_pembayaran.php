@@ -7,7 +7,6 @@
                     <h5 class="m-0 py-2"><strong>Data Kwintasi</strong></h5>
                 </div>
                 <div class="card-body">
-                    <?= $this->session->flashdata('pesan');?>
                     <table id="tabel-akademik" class="table table-striped table-advance table-hover">
                         <thead>
                             <tr bgcolor="white">
